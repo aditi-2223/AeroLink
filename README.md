@@ -2,34 +2,76 @@
 
 ## Overview
 
-AeroLink is a C#/.NET-based web application developed to streamline airline baggage handling operations. The system provides a centralised platform for airline employees to manage flight baggage manifests, verify baggage information, monitor loading progress and report baggage-related issues.
+AeroLink is a C#/.NET-based web application designed to support and streamline airline baggage handling operations. The system provides a centralised platform where airline employees can access flight information, manage baggage manifests, verify baggage details and report operational issues.
 
-The project aims to improve the accuracy and efficiency of baggage handling by reducing manual processes and providing employees with access to the information they need through a single system. It also integrates employee authentication and role-based access to ensure that only authorised staff can access relevant features.
+In traditional baggage handling workflows, employees may need to rely on multiple sources of information and manual processes to verify baggage details and monitor loading progress. This can make it difficult to keep track of baggage, identify errors and communicate issues efficiently.
+
+AeroLink aims to address these challenges by bringing essential baggage management tasks together in one application. It helps employees access relevant flight and baggage information, perform verification checks and maintain more organised records of baggage handling activities.
+
+The application also incorporates employee authentication and role-based access, ensuring that system functionality is available according to an employee's assigned responsibilities.
 
 ## Key Features
 
-- **Employee Authentication:** Allows employees to log in and log out using their employee credentials, with authentication integrated with the HR system.
-- **Flight Manifest Management:** Provides access to flight details and their associated baggage manifests.
-- **Baggage Verification:** Allows baggage handlers to verify baggage tags against flight manifests and update baggage loading statuses.
-- **Special Handling Instructions:** Displays handling requirements for special baggage and allows employees to acknowledge these instructions.
-- **Exception Reporting:** Enables employees to report baggage-related issues and track unresolved exceptions.
-- **Role-Based Access Control:** Provides appropriate access to system functionality based on employee roles, such as baggage handlers and supervisors.
+### 1. Employee Authentication
+- Allows employees to securely log in and log out of the application.
+- Uses employee credentials verified through the HR system.
+- Ensures that only authorised employees can access the system.
+
+### 2. Flight and Manifest Management
+- Provides employees with access to available flight information.
+- Displays baggage manifests associated with individual flights.
+- Helps baggage handlers identify which bags need to be processed for each flight.
+
+### 3. Baggage Verification and Tracking
+- Allows employees to verify baggage tags against the relevant flight manifest.
+- Supports the updating of baggage loading statuses.
+- Helps maintain accurate baggage records and reduces the likelihood of handling errors.
+
+### 4. Special Handling Instructions
+- Displays additional handling requirements for baggage that needs special attention.
+- Allows employees to acknowledge special handling instructions.
+- Helps ensure that specific baggage requirements are recognised during the loading process.
+
+### 5. Exception Reporting
+- Allows employees to report baggage-related problems and discrepancies.
+- Supports the tracking of unresolved exceptions.
+- Helps supervisors identify issues that may require further investigation or action.
+
+### 6. Role-Based Access Control
+- Provides access to application features based on employee responsibilities.
+- Supports different employee roles, including baggage handlers and supervisors.
+- Helps ensure that users can only access functionality relevant to their assigned roles.
+
+## How the System Works
+
+A typical workflow within AeroLink involves the following steps:
+
+1. **Employee Login:** An employee accesses the application and signs in using their employee credentials.
+2. **Access Flight Information:** Once authenticated, the employee can view relevant flight details and associated baggage manifests.
+3. **Verify Baggage:** Baggage handlers check baggage tags against the flight manifest to confirm that the baggage belongs to the correct flight.
+4. **Update Loading Status:** Employees update baggage statuses as the handling and loading process progresses.
+5. **Acknowledge Special Instructions:** Any additional handling requirements are displayed for employees to review and acknowledge.
+6. **Report Exceptions:** If an issue or discrepancy is identified, employees can report it through the application for further attention.
+
+This workflow provides a more structured approach to baggage handling and helps employees keep track of important operational information.
 
 ## Technologies Used
 
-- **Language:** C#
-- **Framework:** ASP.NET Core (.NET 8)
-- **Database:** SQLite
-- **ORM:** Entity Framework Core
-- **Testing:** xUnit
-- **Excel Processing:** ClosedXML
+| Technology | Purpose |
+|---|---|
+| C# | Main programming language |
+| ASP.NET Core (.NET 8) | Web application framework |
+| SQLite | Database management |
+| Entity Framework Core | Database interaction and data management |
+| xUnit | Automated testing |
+| ClosedXML | Excel file processing |
 
 ## Project Structure
 
 ```text
 AeroLink/
 ├── AeroLink.Web/       # Main web application
-├── AeroLink.Tests/     # Automated tests
+├── AeroLink.Tests/     # Automated test project
 ├── AeroLink.sln        # Solution file
 ├── global.json         # .NET SDK configuration
 └── Acceptance_Criteria.md
@@ -39,8 +81,10 @@ AeroLink/
 
 ### Prerequisites
 
-- .NET 8 SDK
-- Git
+Before running the application, ensure you have the following installed:
+
+- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [Git](https://git-scm.com/)
 
 ### Installation and Setup
 
@@ -56,7 +100,7 @@ AeroLink/
    cd AeroLink
    ```
 
-3. Restore the project dependencies:
+3. Restore the required dependencies:
 
    ```bash
    dotnet restore
@@ -68,16 +112,20 @@ AeroLink/
    dotnet run --project AeroLink.Web
    ```
 
-5. Open the local URL displayed in the terminal to access the application.
+5. Open the local URL displayed in the terminal to access AeroLink.
 
 ## Running Tests
 
-To execute the automated tests, run:
+AeroLink includes a separate test project using xUnit. To run the automated tests, execute:
 
 ```bash
 dotnet test
 ```
 
-## Project Purpose
+This runs the available tests across the solution and helps verify that the application's functionality works as expected.
 
-AeroLink was developed as part of a university software development project. It demonstrates the application of web development, database management, authentication and software testing concepts to a practical airline operations scenario. The main focus is to make baggage handling more organised, accurate and manageable through a centralised digital system.
+## Project Objectives
+
+AeroLink was developed as part of a university software development project. Its main objective is to demonstrate how a centralised web application can support everyday airline baggage handling operations.
+
+The project brings together concepts such as web application development, database integration, employee authentication, access control and automated testing. By combining these features, AeroLink aims to make baggage handling workflows more organised, improve information accessibility and support more efficient management of baggage-related issues.
